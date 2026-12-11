@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CryptoLab — Klassik shifrlar laboratoriyasi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-icon">♟</div><div><b>Crypto<span>Lab</span></b><small>CLASSICAL CIPHER SUITE</small></div></div>
+  <div class="nav-label">ASOSIY</div>
+  <button class="nav active" data-page="dashboard">▦ <span>Bosh sahifa</span></button>
+  <button class="nav" data-page="lab">⌘ <span>Shifrlash laboratoriyasi</span></button>
+  <button class="nav" data-page="steps">◷ <span>Algoritm bosqichlari</span></button>
+  <div class="nav-label">TAHLIL VA O‘RGANISH</div>
+  <button class="nav" data-page="analysis">⌕ <span>Kriptotahlil</span></button>
+  <button class="nav" data-page="compare">▥ <span>Taqqoslash</span></button>
+  <button class="nav" data-page="theory">▤ <span>Nazariya</span></button>
+  <div class="nav-label">BOSHQA</div>
+  <button class="nav" data-page="history">◴ <span>Amallar tarixi</span></button>
+</aside>
+<main class="main">
+<header class="topbar"><div class="topbar-title"><span class="eyebrow">KRIPTOGRAFIYA LABORATORIYASI</span><h1 id="pageTitle">Bosh sahifa</h1></div><div class="top-actions"><button class="icon-btn theme-toggle" id="themeBtn" title="Mavzuni almashtirish">☼</button><button class="language-btn" type="button">🇺🇿 <span>UZ</span>⌄</button><span class="avatar">▥</span></div></header>
+<section class="page active" id="dashboard">
+  <div class="hero home-hero">
+    <div class="hero-copy"><span class="pill">✦ Kriptografiya laboratoriyasi</span><h2>Crypto<span>Lab</span></h2><h3>Klassik shifrlash usullarini kashf eting!</h3><p>Sezar, Atbash, Vijiner, Affine va Substitution shifrlari bilan<br class="desktop-only"> tanishib, kriptografiya olamiga sayohat qiling.</p><div class="hero-actions"><button class="primary" data-go="lab">▶ &nbsp; Boshlash</button><button class="secondary" data-go="theory">ⓘ &nbsp; Batafsil</button></div></div>
+    <div class="hero-art cyber-art" aria-label="Neon qalqon va qulf tasviri">
+      <div class="circuit-grid"></div><div class="circuit-trace trace-one"></div><div class="circuit-trace trace-two"></div>
+      <div class="circuit-ring ring-a"></div><div class="circuit-ring ring-b"></div><div class="circuit-ring ring-c"></div>
+      <svg class="hero-shield-svg" viewBox="0 0 360 360" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="shieldOuter" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#09d9ff"/><stop offset=".48" stop-color="#0875c8"/><stop offset="1" stop-color="#43ff35"/></linearGradient>
+          <linearGradient id="shieldInner" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#123b66"/><stop offset=".55" stop-color="#071c36"/><stop offset="1" stop-color="#020b1b"/></linearGradient>
+          <linearGradient id="lockMetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#42efff"/><stop offset="1" stop-color="#0088ff"/></linearGradient>
+          <filter id="blueGlow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          <filter id="greenGlow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+        <path d="M180 22 302 74 292 222 180 328 68 222 58 74Z" fill="#071a2c" stroke="url(#shieldOuter)" stroke-width="13" filter="url(#blueGlow)"/>
+        <path d="M180 48 273 88 265 211 180 287 95 211 87 88Z" fill="url(#shieldInner)" stroke="#087cb7" stroke-width="2"/>
+        <path d="M180 68 252 99 246 198 180 259 114 198 108 99Z" fill="none" stroke="#1b6b9b" stroke-width="2" opacity=".75"/>
+        <g filter="url(#blueGlow)" stroke="url(#lockMetal)" stroke-width="10" fill="none" stroke-linecap="round"><path d="M147 157v-23a33 33 0 0 1 66 0v23"/><rect x="130" y="153" width="100" height="86" rx="9" fill="#052d50"/></g>
+        <circle cx="180" cy="188" r="9" fill="#38eaff" filter="url(#blueGlow)"/><path d="M180 197v19" stroke="#38eaff" stroke-width="8" stroke-linecap="round"/>
+        <path d="M180 22 302 74 292 222 180 328" fill="none" stroke="#4dff39" stroke-width="3" opacity=".65" filter="url(#greenGlow)"/>
+      </svg>
+      <div class="binary-stream">0101&nbsp; 1100&nbsp; 1010<br>1011&nbsp; 0010&nbsp; 0111<br>1100&nbsp; 0101&nbsp; 1001</div>
+      <span class="art-label label-top">AES / CLASSICAL LAB</span><span class="art-label label-bottom">SECURE • ENCRYPT • LEARN</span>
+    </div>
+  </div>
+  <div class="feature-strip">
+    <article class="feature-card blue"><b>♙</b><strong>5 ta klassik<br>shifr</strong></article>
+    <article class="feature-card green"><b>ϟ</b><strong>Tez va qulay<br>interfeys</strong></article>
+    <article class="feature-card blue"><b>▥</b><strong>Kriptotahlil<br>imkoniyati</strong></article>
+    <article class="feature-card green"><b>⚖</b><strong>Taqqoslash<br>va tahlil</strong></article>
+    <article class="feature-card blue"><b>◆</b><strong>Bilim va amaliyot</strong></article>
+  </div>
+  <div class="home-bottom">
+    <div class="home-panel stats-panel"><h3><span>▥</span> Loyiha statistikasi</h3><div class="home-metrics"><div><b>▤</b><strong>5</strong><small>Algoritm</small></div><div><b>◉</b><strong id="dashOps">0</strong><small>Bajarilgan amallar</small></div><div><b>♟</b><strong>7</strong><small>O‘quv bo‘limi</small></div></div></div>
+    <div class="home-panel about-panel"><div><h3><span>●</span> Klassik shifrlar haqida</h3><p>Klassik shifrlash usullari — bu matnni maxfiy qilish uchun ishlatiladigan eng qadimiy va mashhur usullar hisoblanadi.</p><button class="secondary" data-go="theory">Batafsil o‘qish →</button></div><div class="cipher-wheel">A B C<br>D ◉ Z<br>X Y W</div></div>
+  </div>
+</section>
+<section class="page" id="lab">
+  <div class="section-head"><div><span class="eyebrow">AMALIY MODUL</span><h3>Shifrlash laboratoriyasi</h3><p class="muted">Algoritm va kalitni tanlang, matn ustida amal bajaring.</p></div></div>
+  <div class="algorithm-picker"><button class="algorithm-card selected" data-cipher="caesar"><b>C</b><span>Sezar</span><small>Siljitish</small></button><button class="algorithm-card" data-cipher="atbash"><b>A↔Z</b><span>Atbash</span><small>Akslantirish</small></button><button class="algorithm-card" data-cipher="vigenere"><b>V</b><span>Vijiner</span><small>Kalit so‘z</small></button><button class="algorithm-card" data-cipher="affine"><b>ƒ</b><span>Affine</span><small>Modul 26</small></button><button class="algorithm-card" data-cipher="substitution"><b>⇄</b><span>Almashtirish</span><small>26 harf</small></button></div>
+  <div class="panel">
+    <div class="form-row"><label>Shifrlash algoritmi<select id="cipher"><option value="caesar">Sezar shifri</option><option value="atbash">Atbash</option><option value="vigenere">Vijiner shifri</option><option value="affine">Affine shifri</option><option value="substitution">Almashtirish shifri</option></select></label><div id="keyFields" class="key-fields"><label id="shiftWrap">Siljitish miqdori<input id="shift" type="number" value="3" min="-1000" max="1000"></label><label id="vigWrap" class="hidden">Kalit so‘z<input id="vigKey" value="KALIT" maxlength="40"></label><label id="affWrap" class="hidden">Kalitlar (a, b)<div class="inline-inputs"><input id="affA" type="number" value="5"><input id="affB" type="number" value="8"></div></label><label id="subWrap" class="hidden">Almashtirish alifbosi<input id="subKey" value="QWERTYUIOPASDFGHJKLZXCVBNM" maxlength="26"></label></div></div>
+    <div class="work-grid"><label>Asl matn<textarea id="inputText" rows="8" placeholder="Masalan: SALOM DUNYO"></textarea><small class="hint">Shifrlash uchun matnni shu maydonga kiriting.</small></label><label>Natija<textarea id="outputText" rows="8" placeholder="Natija shu yerda ko‘rinadi..." readonly></textarea><small class="hint" id="resultHint">Hozircha natija yo‘q.</small></label></div>
+    <div class="actions"><button class="primary" id="encryptBtn">↗ Shifrlash</button><button class="secondary" id="decryptBtn">↙ Deshifrlash</button><button class="secondary" id="copyBtn">Nusxalash</button><button class="secondary" id="clearBtn">Tozalash</button></div>
+    <div class="cipher-activity" id="cipherActivity"><div class="activity-lock" id="activityLock">▣</div><div class="activity-copy"><b id="activityTitle">Laboratoriya tayyor</b><small id="activityText">Matn va kalitni kiriting. Amal bajarilganda jarayon animatsiyasi ko‘rinadi.</small><div class="digit-track" id="digitTrack"><i>0101</i><i>1100</i><i>0011</i><i>1010</i><i>0110</i><i>1001</i></div></div><span class="activity-status" id="activityStatus">KUTILMOQDA</span></div><div class="result-meta" id="labMeta">Algoritmni tanlang va matn kiriting.</div>
+  </div>
+</section>
+<section class="page" id="steps">
+ <div class="section-head"><div><span class="eyebrow">VIZUAL TUSHUNTIRISH</span><h3>Algoritm qanday ishlaydi?</h3><p class="muted">Sezar shifrining har bir bosqichini ko‘rib chiqing.</p></div></div>
+ <div class="panel"><div class="form-row"><label>Misol matn<input id="stepInput" value="SALOM"></label><label>Siljitish<input id="stepShift" type="number" value="3"></label></div><button class="primary" id="stepRun">Bosqichlarni ko‘rsatish</button><div id="stepResult" class="steps-result"></div></div>
+</section>
+<section class="page" id="analysis">
+ <div class="section-head"><div><span class="eyebrow">TAHLIL MODULI</span><h3>Kriptotahlil</h3><p class="muted">O‘quv maqsadida Sezar shifrining barcha 26 siljitishini ko‘ring.</p></div></div>
+ <div class="panel"><label>Shifrlangan matn<textarea id="analysisInput" rows="4" placeholder="Masalan: VDORP"></textarea></label><button class="primary" id="bruteBtn">Barcha siljitishlarni tekshirish</button><div id="bruteResults" class="table-wrap"></div></div>
+ <div class="panel"><h3>Harf chastotasi</h3><p class="muted">Kiritilgan matnda A–Z harflari necha marta uchrashini hisoblaydi.</p><button class="secondary" id="freqBtn">Chastotani hisoblash</button><div id="freqResults" class="freq-grid"></div></div>
+</section>
+<section class="page" id="compare">
+ <div class="section-head"><div><span class="eyebrow">UMUMIY KO‘RINISH</span><h3>Algoritmlarni taqqoslash</h3><p class="muted">Klassik algoritmlarning ishlash tamoyili va kalit talablarini solishtiring.</p></div></div>
+ <div class="panel table-wrap"><table><thead><tr><th>Algoritm</th><th>Usul</th><th>Kalit</th><th>Deshifrlash</th><th>Asosiy xususiyat</th></tr></thead><tbody>
+ <tr><td>Sezar</td><td>Siljitish</td><td>Butun son</td><td>teskari siljitish</td><td>Juda sodda, 26 variant</td></tr>
+ <tr><td>Atbash</td><td>Akslantirish</td><td>Talab qilinmaydi</td><td>o‘z-o‘ziga teskari</td><td>Har doim bir xil almashtirish</td></tr>
+ <tr><td>Vijiner</td><td>Polialfavit</td><td>Kalit so‘z</td><td>teskari siljitishlar</td><td>Kalit uzunligiga bog‘liq</td></tr>
+ <tr><td>Affine</td><td>Modul arifmetikasi</td><td>a va b</td><td>a ning modulyar teskarisi</td><td>gcd(a,26)=1 bo‘lishi shart</td></tr>
+ <tr><td>Almashtirish</td><td>Monoalfavit</td><td>26 harfli permutatsiya</td><td>teskari jadval</td><td>Harflar birma-bir moslanadi</td></tr>
+ </tbody></table></div>
+ <div class="panel"><h3>Shifrlar haqida qisqacha</h3><div class="compare-bars"><div><span>Sezar</span><div class="bar"><i style="width:18%"></i></div><small>26 ta siljitish</small></div><div><span>Atbash</span><div class="bar"><i style="width:8%"></i></div><small>Kalitsiz</small></div><div><span>Vijiner</span><div class="bar"><i style="width:65%"></i></div><small>Kalit so‘zga bog‘liq</small></div><div><span>Affine</span><div class="bar"><i style="width:35%"></i></div><small>Yaroqli a qiymatlari</small></div><div><span>Almashtirish</span><div class="bar"><i style="width:95%"></i></div><small>Juda ko‘p permutatsiya</small></div></div><small class="hint">Chiziqlar xavfsizlik reytingi emas; kalit variantlari ko‘lamini tushuntirish uchun shartli tasvir.</small></div>
+</section>
+<section class="page" id="theory">
+ <div class="section-head"><div><span class="eyebrow">BILIMLAR BAZASI</span><h3>Nazariya va atamalar</h3></div></div>
+ <div class="theory-grid">
+ <article class="panel"><h3>Kriptografiya</h3><p>Axborotni maxsus matematik usullar yordamida o‘zgartirish va uni ruxsatsiz o‘qishdan himoyalash sohasi.</p></article>
+ <article class="panel"><h3>Shifrlash</h3><p>Ochiq matnni algoritm va kalit yordamida shifrlangan ko‘rinishga o‘tkazish jarayoni.</p></article>
+ <article class="panel"><h3>Deshifrlash</h3><p>Shifrlangan matnni tegishli algoritm va kalit orqali dastlabki ko‘rinishga qaytarish.</p></article>
+ <article class="panel"><h3>Ochiq matn</h3><p>Shifrlashdan oldingi, odatda inson o‘qiy oladigan axborot.</p></article>
+ <article class="panel"><h3>Shifrmatn</h3><p>Shifrlash natijasida hosil bo‘lgan o‘zgartirilgan matn.</p></article>
+ <article class="panel"><h3>Kalit</h3><p>Shifrlash yoki deshifrlash jarayonini boshqaruvchi qiymat yoki belgilar ketma-ketligi.</p></article>
+ <article class="panel"><h3>Klassik shifrlar</h3><p>Tarixan qo‘lda yoki sodda mexanik vositalar bilan bajarilgan almashtirish va o‘rin almashtirish usullari.</p></article>
+ <article class="panel"><h3>Modul arifmetikasi</h3><p>Sonlar bilan qoldiq bo‘yicha amallar bajarish usuli. Affine shifrida mod 26 ishlatiladi.</p></article>
+ </div>
+</section>
+<section class="page" id="history">
+ <div class="section-head"><div><span class="eyebrow">SESSIYA YOZUVLARI</span><h3>Amallar tarixi</h3><p class="muted">Joriy brauzer sessiyasida bajarilgan oxirgi amallar.</p></div><button class="secondary" id="clearHistory">Tarixni tozalash</button></div>
+ <div class="panel table-wrap"><table><thead><tr><th>Vaqt</th><th>Amal</th><th>Algoritm</th><th>Matn</th><th>Natija</th></tr></thead><tbody id="historyBody"><tr><td colspan="5">Hozircha amallar mavjud emas.</td></tr></tbody></table></div>
+</section>
+<footer>CryptoLab · Klassik shifrlarni o‘rganish uchun o‘quv dasturi <span>© 2026</span></footer>
+</main></div>
+<script src="app.js"></script>
+</body></html>
