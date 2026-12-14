@@ -1,2 +1,26 @@
-<!doctype html><html lang="uz" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071524"><title>CryptoLab — Kriptografiya laboratoriyasi</title><link rel="stylesheet" href="style.css"></head><body>
-<div class="shell"><aside id="sidebar" aria-label="Navigation"><a class="brand" href="#dashboard"><span class="brand-icon">♟</span><span>Crypto<b>Lab</b><small>CLASSICAL · MODERN</small></span></a><nav id="nav"></nav><div class="sidebar-foot">CryptoLab 2.0</div></aside><div class="overlay" id="overlay"></div><main><header><div class="head-title"><button id="menu" class="icon" aria-label="Menu" aria-expanded="false">☰</button><div><small id="eyebrow">CRYPTOLAB</small><h1 id="pageTitle"></h1></div></div><div class="head-controls"><select id="lang" aria-label="Language"><option value="0">UZ</option><option value="1">RU</option><option value="2">EN</option></select><button id="theme" class="icon" aria-label="Light / dark">☼</button></div></header><div id="content"></div><footer>CryptoLab · 2026</footer></main></div><div id="toast" role="status" aria-live="polite"></div><script type="module" src="app.js"></script></body></html>
+<!doctype html>
+<html lang="uz" data-theme="dark" data-motion="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#020712">
+<meta name="description" content="CryptoLab — klassik va zamonaviy kriptografiya, kriptotahlil va matematik laboratoriya.">
+<title>CryptoLab — Kriptografiya laboratoriyasi</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="shell">
+  <aside id="sidebar" aria-label="Navigation">
+    <a class="brand" href="#dashboard"><span class="brand-icon" id="brandMark"></span><span class="brand-word">Crypto<b>Lab</b><small>Classical Cipher Suite</small></span></a>
+    <nav id="nav"></nav><div id="sidebarInfo"></div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+  <main>
+    <header><div class="head-title"><button id="menu" class="icon" aria-label="Menu" aria-expanded="false" aria-controls="sidebar"></button><div class="page-heading"><small id="eyebrow">CRYPTOLAB</small><h1 id="pageTitle"></h1></div></div>
+    <div class="head-controls"><button id="theme" class="theme-switch" aria-label="Light / dark"></button><select id="lang" aria-label="Language"><option value="0">🇺🇿 UZ</option><option value="1">🇷🇺 RU</option><option value="2">🇬🇧 EN</option></select><button class="icon stats-icon" id="statsShortcut" data-go="progress" aria-label="Statistics"></button></div></header>
+    <div id="content"></div><footer><span class="footer-lock">▣</span><span id="footerText">CryptoLab · 2026</span></footer>
+  </main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div><script type="module" src="app.js"></script>
+</body></html>

@@ -1,6 +1,6 @@
-# CryptoLab 2.0
+# CryptoLab 2.1
 
-O‘zbek, rus va ingliz tillaridagi interaktiv kriptografiya laboratoriyasi. **17 klassik shifr, 6 Web Crypto moduli, 12 matematika vositasi, 12 menyu.** API, backend yoki hisob talab qilinmaydi. Asosiy interfeys responsive, Dark/Light rejimlari bor.
+O‘zbek, rus va ingliz tillaridagi interaktiv kriptografiya laboratoriyasi. **17 klassik shifr, 6 Web Crypto moduli, 12 matematika vositasi, 12 menyu.** API, backend yoki hisob talab qilinmaydi. Asosiy interfeys responsive, Dark/Light rejimlari bor. Neon-ko‘k va yashil 3D qalqonli bosh sahifa, jonli CSS orbita va animatsiyani to‘xtatish boshqaruvi qo‘shilgan. Harakatni kamaytirish (prefers-reduced-motion) sozlamasi hisobga olinadi.
 
 ## Ishga tushirish
 
@@ -31,7 +31,8 @@ Web Crypto API: AES-256-GCM (random 96-bit IV, 128-bit tag, random 128-bit salt,
 
 ## Tuzilma
 
-- index.html / style.css — responsive shell va dizayn.
+- index.html / style.css / design.js — yangi responsive neon dizayn, dashboard va CSS animatsiya.
+- assets/cyber-shield.webp — original ImageGen 3D illyustratsiya, WebP formatida.
 - app.js / catalog.js — menyular, lokalizatsiya, darslar, testlar va tarix.
 - ciphers/classical.js, math.js, modern.js, analysis.js — mustaqil hisoblash modullari.
 - tests/core.test.js — avtomatik testlar.
@@ -39,7 +40,7 @@ Web Crypto API: AES-256-GCM (random 96-bit IV, 128-bit tag, random 128-bit salt,
 
 ## Maxfiylik
 
-Matnlar va kalitlar localStorage ga yozilmaydi. Faqat ixtiyoriy operatsiya metama’lumotlari, til, mavzu va o‘quv statistikasi saqlanadi. Tarixni tozalash mumkin.
+Matnlar va kalitlar localStorage ga yozilmaydi. Faqat ixtiyoriy operatsiya metama’lumotlari, til, mavzu, animatsiya sozlamasi va o‘quv statistikasi saqlanadi. Tarixni tozalash mumkin.
 
 ## Manba
 
